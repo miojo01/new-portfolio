@@ -1,10 +1,26 @@
+.glass-icons-marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
 .icon-btns {
-  display: grid;
-  grid-gap: 5em;
-  grid-template-columns: repeat(2, 1fr);
-  margin: auto;
+  display: flex;
+  gap: 5em;
+  width: max-content;
   padding: 3em 0;
-  overflow: visible;
+  animation: scrollMarquee 20s linear infinite;
+}
+
+.icon-btns:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 2.5em)); }
 }
 
 .icon-btn {
@@ -89,8 +105,12 @@
   transform: translateY(20%);
 }
 
-@media (min-width: 768px) {
+@media (max-width: 768px) {
   .icon-btns {
-    grid-template-columns: repeat(3, 1fr);
+    gap: 3em;
+  }
+  @keyframes scrollMarquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-50% - 1.5em)); }
   }
 }

@@ -1,12 +1,8 @@
 .chroma-grid {
   position: relative;
   width: 100%;
-  height: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
-  grid-auto-rows: auto;
-  justify-content: center;
-  gap: 1rem;
+  height: auto;
+  overflow: hidden;
   max-width: 1200px;
   margin: 0 auto;
   padding: 1rem;
@@ -17,33 +13,32 @@
   --r: 220px;
 }
 
-@media (min-width: 1024px) and (max-width: 1280px) {
-  .chroma-grid {
-    position: relative;
-    width: 100%;
-    height: auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
-    grid-auto-rows: auto;
-    justify-content: center;
-    gap: 1rem;
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 1rem;
-    box-sizing: border-box;
+.chroma-slider-track {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
 
-    --x: 50%;
-    --y: 50%;
-    --r: 220px;
-    }
+.chroma-page {
+  flex: 0 0 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
+  justify-content: center;
+  align-content: start;
+  gap: 1rem;
 }
 
 
-@media (max-width: 1024px) {
+@media (min-width: 1024px) and (max-width: 1280px) {
   .chroma-grid {
+    max-width: 1500px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .chroma-page {
     grid-template-columns: 320px;
     gap: 0.75rem;
-    padding: 1rem;
   }
 }
 

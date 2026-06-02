@@ -5,7 +5,9 @@ import "./ChromaGrid.css";
 // Terima `onItemClick` di props
 export const ChromaGrid = ({
   items,
-  onItemClick, // Fungsi handler dari App.jsx
+  page = 0,
+  itemsPerPage = 3,
+  onItemClick,
   className = "",
   radius = 300,
   columns = 3,
@@ -85,32 +87,41 @@ export const ChromaGrid = ({
       onPointerMove={handleMove}
       onPointerLeave={handleLeave}
     >
-      {data.map((c, i) => (
-        <article
-          key={i}
-          className="chroma-card"
-          onMouseMove={handleCardMove}
-          // Panggil `onItemClick` saat kartu diklik dan kirim datanya
-          onClick={() => onItemClick(c)}
-          style={
-            {
-              "--card-border": c.borderColor || "transparent",
-              "--card-gradient": c.gradient,
-              cursor: "pointer", // Selalu pointer karena akan membuka modal
-            }
-          }
-        >
-          <div className="chroma-img-wrapper">
-            <img src={c.image} alt={c.title} loading="lazy" />
-          </div>
-          <footer className="chroma-info">
-            <h3 className="name">{c.title}</h3>
-            {c.handle && <span className="handle">{c.handle}</span>}
-            <p className="role">{c.subtitle}</p>
-            {c.location && <span className="location">{c.location}</span>}
-          </footer>
-        </article>
-      ))}
+      <div 
+        className="chroma-slider-track"
+        style={{ transform: `translateX(calc(-${page * 100}%))` }}
+      >
+        {Array.from({ length: Math.ceil(data.length / itemsPerPage) }).map((_, pageIndex) => {
+          const pageItems = data.slice(pageIndex * itemsPerPage, (pageIndex + 1) * itemsPerPage);
+          return (
+            <div key={pageIndex} className="chroma-page">
+              {pageItems.map((c, i) => (
+                <article
+                  key={`${pageIndex}-${i}`}
+                  className="chroma-card"
+                  onMouseMove={handleCardMove}
+                  onClick={() => onItemClick(c)}
+                  style={{
+                    "--card-border": c.borderColor || "transparent",
+                    "--card-gradient": c.gradient,
+                    cursor: "pointer",
+                  }}
+                >
+                  <div className="chroma-img-wrapper">
+                    <img src={c.image} alt={c.title} loading="lazy" />
+                  </div>
+                  <footer className="chroma-info">
+                    <h3 className="name">{c.title}</h3>
+                    {c.handle && <span className="handle">{c.handle}</span>}
+                    <p className="role">{c.subtitle}</p>
+                    {c.location && <span className="location">{c.location}</span>}
+                  </footer>
+                </article>
+              ))}
+            </div>
+          );
+        })}
+      </div>
       <div className="chroma-overlay" />
       <div ref={fadeRef} className="chroma-fade" />
     </div>

@@ -16,14 +16,14 @@ const Footer = () => {
         
         {/* Judul - paling atas di mobile */}
         <h1 className="text-2xl font-bold order-1 md:order-none">
-          Portofolio
+          Portfolio LB
         </h1>
 
         {/* Ikon Sosmed - di tengah di mobile */}
         <div className="flex gap-3 order-2 md:order-none">
-          <a href="https://github.com/rissss21"><i className="ri-github-fill ri-2x"></i></a>
-          <a href="https://www.instagram.com/farisedrikprayoga/"><i className="ri-instagram-fill ri-2x"></i></a>
-          <a href="https://www.youtube.com/@FarisEdrikPrayoga"><i className="ri-youtube-fill ri-2x"></i></a>
+          <a href="mailto:bats.leco@gmail.com"><i className="ri-mail-fill ri-2x"></i></a>
+          <a href="https://linkedin.com/in/leonardobatschauer/" target="_blank" rel="noreferrer"><i className="ri-linkedin-fill ri-2x"></i></a>
+          <a href="https://github.com/miojo01" target="_blank" rel="noreferrer"><i className="ri-github-fill ri-2x"></i></a>
         </div>
 
         {/* Dock - paling bawah di mobile */}

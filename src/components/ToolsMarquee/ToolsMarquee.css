@@ -1,0 +1,16 @@
+.tools-marquee-content {
+  animation: scrollTools 30s linear infinite;
+}
+
+.tools-marquee-wrapper:hover .tools-marquee-content {
+  animation-play-state: paused;
+}
+
+@keyframes scrollTools {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333333%);
+  }
+}

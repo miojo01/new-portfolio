@@ -17,25 +17,30 @@ const GlassIcons = ({ items, className }) => {
     return { background: color };
   };
 
+  // Duplica os itens para o efeito infinito
+  const marqueeItems = [...items, ...items];
+
   return (
-    <div className={`icon-btns ${className || ""}`}>
-      {items.map((item, index) => (
-        <button
-          key={index}
-          className={`icon-btn ${item.customClass || ""}`}
-          aria-label={item.label}
-          type="button"
-        >
-          <span
-            className="icon-btn__back"
-            style={getBackgroundStyle(item.color)}
-          ></span>
-          <span className="icon-btn__front">
-            <span className="icon-btn__icon" aria-hidden="true">{item.icon}</span>
-          </span>
-          <span className="icon-btn__label">{item.label}</span>
-        </button>
-      ))}
+    <div className={`glass-icons-marquee-wrapper ${className || ""}`}>
+      <div className="icon-btns">
+        {marqueeItems.map((item, index) => (
+          <button
+            key={index}
+            className={`icon-btn ${item.customClass || ""}`}
+            aria-label={item.label}
+            type="button"
+          >
+            <span
+              className="icon-btn__back"
+              style={getBackgroundStyle(item.color)}
+            ></span>
+            <span className="icon-btn__front">
+              <span className="icon-btn__icon" aria-hidden="true">{item.icon}</span>
+            </span>
+            <span className="icon-btn__label">{item.label}</span>
+          </button>
+        ))}
+      </div>
     </div>
   );
 };
