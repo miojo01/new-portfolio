@@ -1,61 +1,42 @@
-# Portofolio Web — [Faris Edrik P / rissss21]
+# LB Portfolio 🌐
 
-Selamat datang di portofolio web pribadi saya! 🌐  
-Dibuat dengan React + Vite, ini adalah showcase dari project, skill, dan karya yang ingin saya bagikan.
+Bem-vindo ao repositório do meu portfólio pessoal! 
 
-##  Struktur Project
+Este projeto foi desenvolvido com o objetivo de apresentar meus trabalhos, projetos recentes, habilidades técnicas e facilitar o contato profissional. 
 
-- `public/` — file statis (favicon, assets, dsb.)  
-- `src/` — code utama React (komponen, utilitas, dsb.)  
-- `index.html` — entry point halaman web  
-- `package.json` & `package-lock.json` — manajemen dependencies dan script  
-- `vite.config.js` — konfigurasi build dan dev server Vite  
-- `eslint.config.js` — aturan linting agar kodenya tetap bersih dan konsisten  
-
-##  Fitur Utama
-
-- Dibangun dengan **React + Vite** — ringan, cepat reload, dan performa build optimal  
-- **ESLint** telah terkonfigurasi agar coding style tetap rapi  
-- Struktur modular dan siap dikembangkan—bisa ditambahkan halaman “About”, “Projects”, dsb.
-
-##  Cara Jalankan
-
-1. Clone repository ini:
-```bash
-git clone https://github.com/rissss21/portofolio.git
-cd portofolio
-````
-
-2. Install dependencies:
-```bash
-npm install
-````
-
-3. Jalankan server lokal dengan hot reload:
-```bash
-npm run dev
-````
-
-4. Buat versi production:
-```bash
-npm run build
-````
-
-## &#x20;Quick Preview
-
-Jika sudah di-deploy (contoh: GitHub Pages, Netlify, Vercel), kamu bisa tambahkan link deploy di sini, misalnya:
-[🔗 Lihat versi live](https://username.github.io/portofolio/)
-
-## Tentang Saya
-
-Hai, saya Faris Edrik P (username GitHub: `rissss21`).
-Saya seorang Developer yang suka bikin aplikasi web ringan dengan tampilan modern dan performa tinggi. Scroll aja di project saya, dan jangan sungkan untuk reach out kalau ada pertanyaan!
-
-* **Email:** [email\_farisedrik21@gmail.com](mailto:email_farisedrik21@gmail.com)
-* **LinkedIn:** [linkedin.com/in/farisedp](https://www.linkedin.com/in/farisedp/)
-* **Instagram:** @farisedrikprayoga
+Ele conta com uma interface moderna, animações fluidas, carrossel interativo de projetos e uma vitrine dinâmica com as tecnologias e ferramentas com as quais trabalho no dia a dia.
 
 ---
 
+## 🛠️ Tecnologias Utilizadas
 
-[1]: https://github.com/rissss21/portofolio "GitHub - rissss21/portofolio"
+O projeto foi construído utilizando tecnologias modernas de desenvolvimento web para garantir excelente performance, responsividade e experiência de usuário premium:
+
+- **React** (Biblioteca principal para construção da interface componentizada)
+- **Vite** (Ferramenta de build rápida e moderna para otimização do projeto)
+- **CSS3 Avançado** (Layouts modernos, efeitos de iluminação dinâmicos e responsividade integrada)
+- **GSAP / Framer Motion** (Para transições suaves e micro-interações)
+- **FormSubmit** (Integração segura para recebimento de mensagens diretamente no e-mail)
+
+---
+
+## 💼 Seções do Portfólio
+
+- **Início:** Breve apresentação e boas-vindas.
+- **Projetos:** Carrossel interativo com os meus principais projetos práticos.
+- **Tecnologias:** Apresentação dinâmica das ferramentas que domino.
+- **Contato:** Formulário funcional para propostas ou dúvidas.
+
+---
+
+## 🔒 Termos de Uso e Direitos Autorais
+
+Este repositório é de uso estritamente pessoal para demonstração de portfólio. 
+- **Não é permitida** a reprodução, cópia, distribuição ou modificação do código-fonte para criação de portfólios derivados ou projetos comerciais sem autorização prévia.
+- O design, assets visuais e a lógica implementada são de autoria exclusiva de seu criador.
+
+---
+
+## ✉️ Contato
+
+Se você tiver alguma proposta de projeto, dúvida ou apenas quiser bater um papo profissional, sinta-se à vontade para entrar em contato através do formulário na página web ou diretamente pelos meus canais oficiais.
